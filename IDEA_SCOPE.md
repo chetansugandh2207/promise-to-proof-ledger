@@ -11,9 +11,9 @@
 | Build starts | Sat 29 Aug 2026, 11:00 AM IST |
 | Submission deadline | Sat 5 Sep 2026, 11:00 AM IST |
 | Demo | Sat 5 Sep 2026, 3:00 PM IST |
-| Current milestone | M0 — late; recover before product work |
-| Live URL | Not created |
-| Public repo | Not created |
+| Current milestone | M1 — one ugly complete flow |
+| Live URL | https://my-build-week-project-rouge.vercel.app |
+| Public repo | https://github.com/chetansugandh2207/promise-to-proof-ledger |
 | Last updated | Sun 30 Aug 2026 IST |
 
 ### status language
@@ -554,7 +554,7 @@ Any change to these requires a written scope decision in section 15.
 
 ### active milestone
 
-M0 — feasibility and setup recovery.
+M1 — one ugly complete flow.
 
 ### implemented
 
@@ -568,7 +568,8 @@ M0 — feasibility and setup recovery.
 
 ### live
 
-- Nothing yet.
+- The foundation screen is live at https://my-build-week-project-rouge.vercel.app.
+- The source is in the public repository at https://github.com/chetansugandh2207/promise-to-proof-ledger.
 
 ### verified
 
@@ -576,14 +577,17 @@ M0 — feasibility and setup recovery.
 - The idea lock, ten analysis categories and AI Agent as a Service track were approved in conversation.
 - A five-case planted-error dry run rejected all five incorrect claims using later official RIL disclosures. This is not the formal independent-model pass because the same assistant selected and reviewed the cases.
 - The formal independent-model planted-error test passed 5/5: a fresh ChatGPT session rejected every incorrect claim, cited the correct official RIL evidence and invented no replacement claim. Required threshold was 4/5.
+- The production URL was fetched logged out and returned the Promise Tracker title, core statement and FY 2025-26 report label.
+- The GitHub repository was checked as public with `main` as its default branch.
+- M0 acceptance passed: the app is publicly live, the public repo exists and the riskiest-assumption result is written down.
 
 ### current blocker
 
-The saved GitHub CLI login has expired. Convex access, Vercel deployment, model/API choice and PDF page extraction remain untested.
+Vercel's direct GitHub connection failed, so deployments are manual for now. Convex access, model/API choice and full PDF page extraction remain untested.
 
 ### next single action
 
-Run `gh auth login` in a normal terminal and complete the GitHub browser sign-in.
+Choose and verify the model/API that will process one representative hard annual-report input for M1.
 
 ## 15. decision log
 
