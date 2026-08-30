@@ -578,6 +578,7 @@ M1 — one ugly complete flow.
 - A five-case planted-error dry run rejected all five incorrect claims using later official RIL disclosures. This is not the formal independent-model pass because the same assistant selected and reviewed the cases.
 - The formal independent-model planted-error test passed 5/5: a fresh ChatGPT session rejected every incorrect claim, cited the correct official RIL evidence and invented no replacement claim. Required threshold was 4/5.
 - The production URL was fetched logged out and returned the Promise Tracker title, core statement and FY 2025-26 report label.
+- The builder confirmed the live foundation screen displays correctly on a phone.
 - The GitHub repository was checked as public with `main` as its default branch.
 - M0 acceptance passed: the app is publicly live, the public repo exists and the riskiest-assumption result is written down.
 
